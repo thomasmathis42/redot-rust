@@ -1,6 +1,6 @@
 # Redot Rust Compatibility
 
-`redot-rust-compat` is the pinned build, validation, packaging, and test path for Rust GDExtensions on the exact official Redot 26.2 and 26.3 engines in the lock. It builds against the unchanged 26.2 binding snapshot (Godot API `4.5.2`, single precision), records runtime certification separately, and uses `godot-rust/gdext` JSON mode without a fork.
+`redot-rust` is the pinned build, validation, packaging, and test path for Rust GDExtensions on the exact official Redot 26.2 and 26.3 engines in the lock. It builds against the unchanged 26.2 binding snapshot (Godot API `4.5.2`, single precision), records runtime certification separately, and uses `godot-rust/gdext` JSON mode without a fork.
 
 The repository includes:
 
